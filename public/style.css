@@ -1,0 +1,132 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+}
+
+/* Main calculator container */
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+h1 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    margin-bottom: 8px;
+    color: #334155;
+    font-weight: bold;
+}
+
+input {
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Calculate button */
+button, .button {
+    display: inline-block;
+    padding: 14px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+button:hover, .button:hover {
+    background-color: #1d4ed8;
+}
+
+/* BMI result styling */
+.result {
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 12px;
+}
+
+.result h2 {
+    font-size: 36px;
+    margin: 5px;
+}
+
+.result p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.underweight {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.normal {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.overweight {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.obese {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.footer {
+    margin-top: 25px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    .container {
+        padding: 25px 20px;
+    }
+}
